@@ -3,6 +3,7 @@ name = "assertables"
 version = "10.1.0"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 edition = "2024"
+rust-version = "1.99"
 description = "Assertables: assert macros for better testing, debugging, quality assurance, and runtime reliability."
 readme = "README.md"
 repository = "https://github.com/assertables/assertables-rust-crate/"
